@@ -1,16 +1,6 @@
 # flutter_api_weather
+<img width="478" height="1025" alt="Image" src="https://github.com/user-attachments/assets/c2d8868e-e6ac-4df0-9aaf-65a4b77f27b6" />
 
-A new Flutter project.
+<img width="466" height="999" alt="Image" src="https://github.com/user-attachments/assets/37eb9230-e229-4a65-a24c-3e3976f0354d" />
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="461" height="1005" alt="Image" src="https://github.com/user-attachments/assets/6cf97e6c-8528-4a5e-9033-05c3daa08105" />
